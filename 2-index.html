@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orange Skies - A Generated Sky Study</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#120806; color:#fbeadf;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x:hidden; }
+  .stage { position:relative; height:100vh; min-height:600px; overflow:hidden;
+    background: radial-gradient(120% 90% at 50% 110%, #ffb066 0%, #f2703c 22%, #b8402c 44%, #5c1f22 70%, #1a0a0e 100%); }
+  .cloud { position:absolute; border-radius:50%; filter: blur(38px); opacity:.72; mix-blend-mode: screen; }
+  .c1 { width:70vw; height:44vh; left:-14vw; top:26vh; background: radial-gradient(circle at 40% 50%, #ffd7a6, #ff8a4a 45%, transparent 72%); animation: drift1 34s ease-in-out infinite alternate; }
+  .c2 { width:58vw; height:36vh; right:-10vw; top:34vh; background: radial-gradient(circle at 60% 50%, #ffc38c, #f06a3a 46%, transparent 74%); animation: drift2 44s ease-in-out infinite alternate; }
+  .c3 { width:46vw; height:30vh; left:22vw; top:48vh; background: radial-gradient(circle at 50% 50%, #ffb27a, #c9422c 50%, transparent 76%); opacity:.55; animation: drift3 27s ease-in-out infinite alternate; }
+  .c4 { width:34vw; height:26vh; left:52vw; top:18vh; background: radial-gradient(circle at 50% 50%, #ffd9b0, #ff9a58 48%, transparent 78%); opacity:.4; animation: drift2 38s ease-in-out infinite alternate-reverse; }
+  @keyframes drift1 { from { transform: translate3d(0,0,0) scale(1) } to { transform: translate3d(8vw,-5vh,0) scale(1.12) } }
+  @keyframes drift2 { from { transform: translate3d(0,0,0) scale(1.06) } to { transform: translate3d(-9vw,-3vh,0) scale(.96) } }
+  @keyframes drift3 { from { transform: translate3d(0,2vh,0) scale(.98) } to { transform: translate3d(5vw,-6vh,0) scale(1.1) } }
+  .grain { position:absolute; inset:0; opacity:.16; pointer-events:none;
+    background-image: radial-gradient(1px 1px at 20% 30%, #fff6, transparent), radial-gradient(1px 1px at 70% 60%, #fff4, transparent), radial-gradient(1px 1px at 40% 80%, #fff5, transparent); }
+  .copy { position:absolute; left:0; right:0; bottom:8vh; padding:0 30px; text-align:center; z-index:4; }
+  .copy h1 { margin:0 0 12px; font-size:clamp(32px,6.4vw,64px); letter-spacing:-.02em; line-height:1.03; text-shadow:0 2px 30px rgba(80,20,10,.5); }
+  .copy p { margin:0 auto; max-width:520px; font-size:16px; line-height:1.7; color:#ffe6d4; opacity:.92; }
+  .tag { display:inline-block; margin-bottom:16px; font-size:11px; letter-spacing:.32em; text-transform:uppercase; color:#ffd9b8; opacity:.8; }
+  .rail { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:26px; }
+  .rail span { border:1px solid rgba(255,255,255,.26); background:rgba(60,12,8,.28); padding:8px 14px; border-radius:999px; font-size:12.5px; backdrop-filter:blur(4px); }
+  .panel { background:#160a09; padding:80px 28px; }
+  .inner { max-width:920px; margin:0 auto; }
+  h2 { font-size:clamp(22px,3.2vw,32px); margin:0 0 14px; }
+  .inner p { color:#d9bfb4; line-height:1.78; }
+  .rows { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:32px; }
+  .row { border:1px solid #33201c; border-radius:16px; padding:20px; background:#1d0f0d; }
+  .row h3 { margin:0 0 8px; font-size:15.5px; color:#ffcfae; }
+  .row p { margin:0; font-size:14px; color:#b89e94; line-height:1.7; }
+  footer { text-align:center; padding:30px 24px 46px; color:#7a5f57; font-size:12.5px; background:#160a09; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="cloud c1"></div>
+  <div class="cloud c2"></div>
+  <div class="cloud c3"></div>
+  <div class="cloud c4"></div>
+  <div class="grain"></div>
+  <div class="copy">
+    <div class="tag">generated sky · loop</div>
+    <h1>Nothing happens.<br>That is the point.</h1>
+    <p>A four second clip of orange cloud and smoke drifting over nothing. No subject, no cut, no camera. The whole image is light moving slowly.</p>
+    <div class="rail"><span>slow drift</span><span>no cuts</span><span>single take</span><span>4s loop</span></div>
+  </div>
+</div>
+<div class="panel">
+  <div class="inner">
+    <h2>Why an empty sky holds attention</h2>
+    <p>A clip with no subject has to carry itself on motion and colour alone. What makes it work is restraint: two or three tones, one direction of drift, and a blur that is heavy enough that the eye reads cloud rather than shape.</p>
+    <div class="rows">
+      <div class="row"><h3>One direction</h3><p>Every layer drifts the same way. Opposite motion reads as two clips stacked, not one sky.</p></div>
+      <div class="row"><h3>Three tones</h3><p>Deep red base, orange body, cream highlight. A fourth tone turns the frame muddy.</p></div>
+      <div class="row"><h3>Heavy blur</h3><p>Soft edges at every scale. Sharp detail anywhere in the frame breaks the illusion instantly.</p></div>
+    </div>
+  </div>
+</div>
+<footer>Built as a web page from a generated sky clip. CSS only, no video, no libraries.</footer>
+</body>
+</html>
